@@ -1,3 +1,5 @@
+> 镜像自 [MengMengCode/VoCat](https://github.com/MengMengCode/VoCat)，原仓库更新由 GitHub Actions 自动同步。
+
 <p align="center">
   <img src="web/public/favicon.svg" width="96" alt="Vocat">
 </p>
